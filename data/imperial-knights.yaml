@@ -1,7 +1,7 @@
 name: Imperial Knights
 slug: imperial-knights
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Dominus Foebreakers
     dp: 1
@@ -37,10 +37,9 @@ detachments:
       - { name: Knight of the Opus Machina (Aura), points: 15 }
       - { name: Magos Questoris, points: 20 }
   - name: Questoris Companions
-    dp: 3
+    dp: 2
     objectives:
       - TAKE AND HOLD
-      - RECONNAISSANCE
     enhancements:
       - { name: Crushing Condemnation, points: 10 }
       - { name: Herald of Triumph, points: 15 }
@@ -167,11 +166,11 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 425 }
+          - { models: 1, points: 435 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 450 }
+          - { models: 1, points: 460 }
   - name: Knight Crusader
     pricing:
       - range: "[1,1]"
@@ -249,11 +248,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 390 }
+          - { models: 1, points: 400 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 405 }
+          - { models: 1, points: 415 }
   - name: Knight Warden
     pricing:
       - range: "[1,2]"

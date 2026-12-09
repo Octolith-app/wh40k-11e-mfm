@@ -1,32 +1,31 @@
 name: Thousand Sons
 slug: thousand-sons
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Changehost Of Deceit
     dp: 2
     objectives:
       - RECONNAISSANCE
     enhancements:
-      - { name: Diabolic Savant, points: 20 }
+      - { name: Diabolic Savant, points: 15 }
       - { name: Duplicitous Malediction, points: 15 }
       - { name: Nethershriek Mind-Eater, points: 10 }
       - { name: Tome of True Names, points: 20 }
   - name: Grand Coven
     dp: 3
     objectives:
-      - DISRUPTION
       - PRIORITY ASSETS
+      - PURGE THE FOE
     enhancements:
       - { name: Eldritch Vortex of E’Taph, points: 35 }
       - { name: Incandaeum, points: 15 }
-      - { name: Lord of Forbidden Lore, points: 20 }
+      - { name: Lord of Forbidden Lore, points: 15 }
       - { name: Umbralefic Crystal, points: 30 }
   - name: Hexwarp Thrallband
-    dp: 3
+    dp: 2
     objectives:
       - TAKE AND HOLD
-      - RECONNAISSANCE
     enhancements:
       - { name: Arcane Might, points: 20 }
       - { name: Empowered Manifestation, points: 20 }
@@ -35,20 +34,21 @@ detachments:
   - name: Ritual Of Regeneration
     dp: 1
     objectives:
-      - TAKE AND HOLD
+      - PRIORITY ASSETS
+    unique: Rubricae
     enhancements:
-      - { name: Curse of Life, points: 20 }
+      - { name: Curse of Life, points: 30 }
       - { name: Eruption of Vitality, points: 35 }
   - name: Rubricae Phalanx
-    dp: 3
+    dp: 2
     objectives:
       - TAKE AND HOLD
-      - PRIORITY ASSETS
+    unique: Rubricae
     enhancements:
       - { name: Arcane Thralls, points: 5 }
       - { name: Lord of the Rubricae, points: 15 }
       - { name: Risen Rubricae, points: 30 }
-      - { name: Stave Abominus, points: 20 }
+      - { name: Stave Abominus, points: 15 }
   - name: Sekhetar Cohort
     dp: 1
     objectives:
@@ -60,7 +60,6 @@ detachments:
     dp: 1
     objectives:
       - RECONNAISSANCE
-    unique: Mutant
     enhancements:
       - { name: Thicket of Bladed Bone (Upgrade), points: 10 }
       - { name: Unravelled Fates, points: 15 }
@@ -77,19 +76,18 @@ detachments:
     dp: 2
     objectives:
       - PURGE THE FOE
-    unique: Mutant
     enhancements:
       - { name: Bray Lord, points: 15, leaderTo: [ Tzaangors ] }
-      - { name: Diamond of Distortion, points: 20 }
-      - { name: Flowing Flesh, points: 10 }
-      - { name: Warpmeld Dagger, points: 10 }
+      - { name: Diamond of Distortion, points: 20, leaderTo: [ Tzaangors ] }
+      - { name: Flowing Flesh, points: 10, leaderTo: [ Tzaangors ] }
+      - { name: Warpmeld Dagger, points: 10, leaderTo: [ Tzaangors ] }
 units:
   - name: Ahriman
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 105 }
+          - { models: 1, points: 95 }
     leaderTo:
       - Rubric Marines
       - Tzaangor Enlightened
@@ -152,25 +150,25 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 185 }
+          - { models: 1, points: 175 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 195 }
+          - { models: 1, points: 185 }
   - name: Daemon Prince Of Tzeentch
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 170 }
+          - { models: 1, points: 185 }
   - name: Daemon Prince Of Tzeentch With Wings
     pricing:
-      - range: "[1,1]"
-        label: Your 1st Unit Costs
+      - range: "[1,2]"
+        label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 170 }
-      - range: "[2,)"
-        label: Your 2nd + Unit Costs
+          - { models: 1, points: 160 }
+      - range: "[3,)"
+        label: Your 3rd + Unit Costs
         costs:
           - { models: 1, points: 180 }
   - name: Defiler
@@ -184,7 +182,7 @@ units:
         costs:
           - { models: 1, points: 350 }
     wargear:
-      - { item: Hades Lascannon, points: 15 }
+      - { item: Hades Lascannon, points: 10 }
       - { item: Heavy Reaper Autocannon, points: 15 }
   - name: Exalted Sorcerer
     pricing:
@@ -199,7 +197,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 95 }
+          - { models: 1, points: 85 }
     leaderTo:
       - Rubric Marines
       - Tzaangor Enlightened
@@ -229,19 +227,19 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 110 }
+          - { models: 1, points: 100 }
   - name: Heldrake
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 175 }
+          - { models: 1, points: 160 }
   - name: Infernal Master
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 105 }
+          - { models: 1, points: 100 }
     leaderTo:
       - Rubric Marines
   - name: Kairos Fateweaver
@@ -250,24 +248,24 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 305 }
+          - { models: 1, points: 285 }
   - name: Lord Of Change
     groupTitle: Scintillating Legions
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 320 }
+          - { models: 1, points: 310 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 340 }
+          - { models: 1, points: 330 }
   - name: Magnus The Red
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 455 }
+          - { models: 1, points: 440 }
   - name: Maulerfiend
     pricing:
       - range: "[1,2]"
@@ -294,30 +292,30 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 115 }
+          - { models: 10, points: 105 }
   - name: Rubric Marines
     pricing:
       - range: "[1,3]"
         label: Your 1st To 3rd Units Cost
         costs:
-          - { models: 5, points: 115 }
-          - { models: 10, points: 210 }
+          - { models: 5, points: 105 }
+          - { models: 10, points: 190 }
       - range: "[4,)"
         label: Your 4th + Unit Costs
         costs:
-          - { models: 5, points: 125 }
-          - { models: 10, points: 220 }
+          - { models: 5, points: 115 }
+          - { models: 10, points: 200 }
   - name: Scarab Occult Terminators
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 200 }
+          - { models: 5, points: 190 }
           - { models: 10, points: 425 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 240 }
+          - { models: 5, points: 230 }
           - { models: 10, points: 465 }
   - name: Screamers
     groupTitle: Scintillating Legions
@@ -344,11 +342,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 100 }
+          - { models: 1, points: 95 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 110 }
+          - { models: 1, points: 105 }
     leaderTo:
       - Rubric Marines
   - name: Sorcerer In Terminator Armour

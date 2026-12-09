@@ -1,7 +1,7 @@
 name: Orks
 slug: orks
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Blitz Brigade
     dp: 1
@@ -9,7 +9,7 @@ detachments:
       - TAKE AND HOLD
     enhancements:
       - { name: Boss Boomer (Upgrade), points: 10 }
-      - { name: Targetin’ Gizmos (Upgrade), points: 25 }
+      - { name: Targetin’ Gizmos (Upgrade), points: 35 }
   - name: Brute Bosses
     dp: 1
     objectives:
@@ -91,7 +91,7 @@ detachments:
       - TAKE AND HOLD
     enhancements:
       - { name: Kill Kommanda, points: 20, leaderTo: [ Kommandos ] }
-      - { name: Throat-slittas (Upgrade), points: 15 }
+      - { name: Throat-slittas (Upgrade), points: 15, leaderTo: [ Kommandos ] }
   - name: War Horde
     dp: 3
     objectives:
@@ -107,8 +107,8 @@ detachments:
     objectives:
       - PRIORITY ASSETS
     enhancements:
-      - { name: Kaptin's Hat, points: 25, leaderTo: [ Flash Gitz ] }
-      - { name: Supa-snazz Dakka (Upgrade), points: 25 }
+      - { name: Kaptin's Hat, points: 35, leaderTo: [ Flash Gitz ] }
+      - { name: Supa-snazz Dakka (Upgrade), points: 25, leaderTo: [ Flash Gitz ] }
   - name: Wurrband
     dp: 1
     objectives:
@@ -123,7 +123,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 30 }
+          - { models: 1, points: 25 }
     supportTo:
       - Boyz
       - Nobz
@@ -132,11 +132,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 160 }
+          - { models: 1, points: 170 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 180 }
+          - { models: 1, points: 190 }
   - name: Beast Snagga Boyz
     pricing:
       - range: "[1,3]"
@@ -181,6 +181,7 @@ units:
       - Boyz
       - Breaka Boyz
       - Flash Gitz
+      - Lootas
       - Mek Gunz
       - Nobz
       - Tankbustas
@@ -189,11 +190,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 160 }
+          - { models: 1, points: 165 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 180 }
+          - { models: 1, points: 190 }
   - name: Big Mek In Mega Armour
     pricing:
       - range: "[1,)"
@@ -215,6 +216,7 @@ units:
           - { models: 1, points: 125 }
     leaderTo:
       - Boyz
+      - Lootas
       - Mek Gunz
       - Nobz
       - Tankbustas
@@ -281,11 +283,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 6, points: 120 }
+          - { models: 6, points: 110 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 6, points: 130 }
+          - { models: 6, points: 120 }
   - name: Burna Boyz
     pricing:
       - range: "[1,)"
@@ -369,18 +371,18 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 325 }
+          - { models: 1, points: 305 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 355 }
+          - { models: 1, points: 335 }
   - name: Gretchin
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
           - { models: 10, points: 45 }
-          - { models: 20, points: 80 }
+          - { models: 20, points: 90 }
   - name: Grot Mega-Tank
     pricing:
       - range: "[1,)"
@@ -432,11 +434,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 175 }
+          - { models: 1, points: 185 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 195 }
+          - { models: 1, points: 205 }
   - name: Kill Tank
     pricing:
       - range: "[1,)"
@@ -450,18 +452,18 @@ units:
         label: Your 1st To 2nd Units Cost
         costs:
           - { models: 3, points: 130 }
-          - { models: 6, points: 275 }
+          - { models: 6, points: 285 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
           - { models: 3, points: 170 }
-          - { models: 6, points: 315 }
+          - { models: 6, points: 325 }
   - name: Kommandos
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 125 }
+          - { models: 10, points: 115 }
   - name: Lifta Wagon
     pricing:
       - range: "[1,)"
@@ -519,10 +521,11 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 55 }
+          - { models: 1, points: 65 }
     supportTo:
       - Boyz
       - Flash Gitz
+      - Lootas
       - Mek Gunz
       - Nobz
       - Tankbustas
@@ -552,11 +555,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 345 }
+          - { models: 1, points: 325 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 375 }
+          - { models: 1, points: 355 }
   - name: Mozrog Skragbad
     pricing:
       - range: "[1,)"
@@ -568,7 +571,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 165 }
+          - { models: 1, points: 175 }
     leaderTo:
       - Meganobz
   - name: Nobz
@@ -576,13 +579,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 115 }
-          - { models: 10, points: 230 }
+          - { models: 5, points: 110 }
+          - { models: 10, points: 220 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 145 }
-          - { models: 10, points: 260 }
+          - { models: 5, points: 130 }
+          - { models: 10, points: 240 }
     wargear:
       - { item: Paired Krumpas, points: 5 }
   - name: Painboss
@@ -607,7 +610,9 @@ units:
     supportTo:
       - Boyz
       - Breaka Boyz
+      - Burna Boyz
       - Flash Gitz
+      - Lootas
       - Nobz
       - Tankbustas
   - name: Rukkatrukk Squigbuggies
@@ -630,13 +635,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 4, points: 130 }
-          - { models: 8, points: 260 }
+          - { models: 4, points: 120 }
+          - { models: 8, points: 240 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 4, points: 160 }
-          - { models: 8, points: 290 }
+          - { models: 4, points: 150 }
+          - { models: 8, points: 270 }
   - name: Stompa
     pricing:
       - range: "[1,1]"
@@ -652,28 +657,28 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 70 }
-          - { models: 10, points: 140 }
+          - { models: 5, points: 65 }
+          - { models: 10, points: 130 }
   - name: Tankbustas
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 6, points: 160 }
+          - { models: 6, points: 170 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 6, points: 170 }
+          - { models: 6, points: 180 }
   - name: Trukk
     pricing:
       - range: "[1,3]"
         label: Your 1st To 3rd Units Cost
         costs:
-          - { models: 1, points: 60 }
+          - { models: 1, points: 70 }
       - range: "[4,)"
         label: Your 4th + Unit Costs
         costs:
-          - { models: 1, points: 70 }
+          - { models: 1, points: 80 }
   - name: Warbikers
     pricing:
       - range: "[1,)"

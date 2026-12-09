@@ -1,7 +1,7 @@
 name: Deathwatch
 slug: deathwatch
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 parent: Space Marines
 detachments:
   - name: Assault Brethren
@@ -10,8 +10,8 @@ detachments:
       - TAKE AND HOLD
     unique: Doctrines
     enhancements:
-      - { name: Furious Assault (Upgrade), points: 10 }
-      - { name: Imperium’s Sword, points: 20 }
+      - { name: Furious Assault (Upgrade), points: 15 }
+      - { name: Imperium’s Sword, points: 30 }
   - name: Black Spear Task Force
     dp: 3
     objectives:
@@ -140,8 +140,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 3, points: 90 }
-          - { models: 6, points: 180 }
+          - { models: 3, points: 95 }
+          - { models: 6, points: 190 }
   - name: Ancient
     groupTitle: Space Marines
     pricing:
@@ -162,14 +162,13 @@ units:
       - Intercessor Squad
       - Sternguard Veteran Squad
       - Sword Brethren Squad
-      - Vanguard Veteran Squad
   - name: Ancient In Terminator Armour
     groupTitle: Space Marines
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 75 }
+          - { models: 1, points: 95 }
     supportTo:
       - Deathwatch Terminator Squad
       - Deathwing Knights
@@ -199,6 +198,7 @@ units:
       - Intercessor Squad
       - Sternguard Veteran Squad
       - Sword Brethren Squad
+      - Vanguard Veteran Squad
   - name: Apothecary Biologis
     groupTitle: Space Marines
     pricing:
@@ -218,21 +218,21 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 85 }
-          - { models: 10, points: 170 }
+          - { models: 5, points: 80 }
+          - { models: 10, points: 160 }
   - name: Assault Intercessors With Jump Packs
     groupTitle: Space Marines
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 95 }
-          - { models: 10, points: 190 }
+          - { models: 5, points: 90 }
+          - { models: 10, points: 180 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 105 }
-          - { models: 10, points: 200 }
+          - { models: 5, points: 100 }
+          - { models: 10, points: 190 }
   - name: Astraeus
     groupTitle: Space Marines
     pricing:
@@ -270,13 +270,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 3, points: 90 }
-          - { models: 6, points: 180 }
+          - { models: 3, points: 95 }
+          - { models: 6, points: 190 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 3, points: 110 }
-          - { models: 6, points: 200 }
+          - { models: 3, points: 115 }
+          - { models: 6, points: 210 }
   - name: Brutalis Dreadnought
     groupTitle: Space Marines
     pricing:
@@ -438,10 +438,14 @@ units:
   - name: Chaplain On Bike
     groupTitle: Space Marines
     pricing:
-      - range: "[1,)"
-        label: Your Unit Costs
+      - range: "[1,2]"
+        label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 75 }
+          - { models: 1, points: 85 }
+      - range: "[3,)"
+        label: Your 3rd + Unit Costs
+        costs:
+          - { models: 1, points: 95 }
     leaderTo:
       - Outrider Squad
       - Ravenwing Black Knights
@@ -460,35 +464,48 @@ units:
   - name: Company Heroes
     groupTitle: Space Marines
     pricing:
-      - range: "[1,2]"
-        label: Your 1st To 2nd Units Cost
+      - range: "[1,1]"
+        label: Your 1st Unit Costs
         costs:
-          - { models: 4, points: 125 }
-      - range: "[3,)"
-        label: Your 3rd + Unit Costs
+          - { models: 4, points: 135 }
+      - range: "[2,)"
+        label: Your 2nd + Unit Costs
         costs:
-          - { models: 4, points: 145 }
+          - { models: 4, points: 155 }
   - name: Corvus Blackstar
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
           - { models: 1, points: 180 }
+  - name: Damned Legionnaires
+    groupTitle: Space Marines
+    pricing:
+      - range: "[1,1]"
+        label: Your 1st Unit Costs
+        costs:
+          - { models: 10, points: 165 }
+      - range: "[2,)"
+        label: Your 2nd + Unit Costs
+        costs:
+          - { models: 10, points: 180 }
   - name: Deathwatch Terminator Squad
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
           - { models: 5, points: 190 }
-          - { models: 10, points: 380 }
+          - { models: 10, points: 400 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
           - { models: 5, points: 230 }
-          - { models: 10, points: 420 }
+          - { models: 10, points: 440 }
     wargear:
-      - { item: Storm Shield, points: 5 }
+      - { item: Storm Shield, points: 10 }
       - { item: Cyclone Missile Launcher, points: 10 }
+      - { item: Chainfist, points: 5 }
+      - { item: Plasma cannon, points: 10 }
   - name: Deathwatch Veterans
     pricing:
       - range: "[1,)"
@@ -537,10 +554,16 @@ units:
   - name: Eliminator Squad
     groupTitle: Space Marines
     pricing:
-      - range: "[1,)"
-        label: Your Unit Costs
+      - range: "[1,2]"
+        label: Your 1st To 2nd Units Cost
         costs:
           - { models: 3, points: 85 }
+      - range: "[3,)"
+        label: Your 3rd + Unit Costs
+        costs:
+          - { models: 3, points: 95 }
+    wargear:
+      - { item: Las Fusil, points: 5 }
   - name: Eradicator Squad With Heavy Bolters
     groupTitle: Space Marines
     pricing:
@@ -560,12 +583,12 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 3, points: 100 }
+          - { models: 3, points: 110 }
           - { models: 6, points: 200 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 3, points: 120 }
+          - { models: 3, points: 130 }
           - { models: 6, points: 220 }
   - name: Falchion
     pricing:
@@ -659,13 +682,15 @@ units:
       - range: "[1,3]"
         label: Your 1st To 3rd Units Cost
         costs:
-          - { models: 1, points: 70 }
+          - { models: 1, points: 90 }
       - range: "[4,)"
         label: Your 4th + Unit Costs
         costs:
-          - { models: 1, points: 80 }
+          - { models: 1, points: 100 }
     wargear:
       - { item: Orbital Comms Array, points: 10 }
+      - { item: Bellicatus Missile Array, points: 5 }
+      - { item: Ironhail Skytalon Array, points: 5 }
   - name: Inceptor Squad
     groupTitle: Space Marines
     pricing:
@@ -685,12 +710,12 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 90 }
+          - { models: 5, points: 95 }
           - { models: 10, points: 170 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 100 }
+          - { models: 5, points: 105 }
           - { models: 10, points: 180 }
   - name: Indomitor Kill Team
     pricing:
@@ -729,8 +754,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 85 }
-          - { models: 10, points: 170 }
+          - { models: 5, points: 80 }
+          - { models: 10, points: 150 }
   - name: Invader Atvs
     groupTitle: Space Marines
     pricing:
@@ -752,11 +777,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 135 }
+          - { models: 1, points: 145 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 150 }
+          - { models: 1, points: 160 }
   - name: Judiciar
     groupTitle: Space Marines
     pricing:
@@ -776,7 +801,6 @@ units:
       - Intercessor Squad
       - Sternguard Veteran Squad
       - Sword Brethren Squad
-      - Vanguard Veteran Squad
   - name: Kratos
     pricing:
       - range: "[1,)"
@@ -801,11 +825,11 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 230 }
+          - { models: 1, points: 220 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 250 }
+          - { models: 1, points: 240 }
   - name: Land Raider Excelsior
     pricing:
       - range: "[1,)"
@@ -819,18 +843,22 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 245 }
+          - { models: 1, points: 260 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 265 }
+          - { models: 1, points: 280 }
   - name: Land Speeder
     groupTitle: Space Marines
     pricing:
-      - range: "[1,)"
-        label: Your Unit Costs
+      - range: "[1,2]"
+        label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 105 }
+          - { models: 1, points: 115 }
+      - range: "[3,)"
+        label: Your 3rd + Unit Costs
+        costs:
+          - { models: 1, points: 125 }
   - name: Librarian
     groupTitle: Space Marines
     pricing:
@@ -853,10 +881,14 @@ units:
   - name: Librarian In Phobos Armour
     groupTitle: Space Marines
     pricing:
-      - range: "[1,)"
-        label: Your Unit Costs
+      - range: "[1,2]"
+        label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 75 }
+          - { models: 1, points: 85 }
+      - range: "[3,)"
+        label: Your 3rd + Unit Costs
+        costs:
+          - { models: 1, points: 95 }
     leaderTo:
       - Eliminator Squad
       - Incursor Squad
@@ -901,7 +933,6 @@ units:
       - Intercessor Squad
       - Sternguard Veteran Squad
       - Sword Brethren Squad
-      - Vanguard Veteran Squad
   - name: Lieutenant In Phobos Armour
     groupTitle: Space Marines
     pricing:
@@ -936,8 +967,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 3, points: 80 }
-          - { models: 6, points: 160 }
+          - { models: 3, points: 90 }
+          - { models: 6, points: 180 }
   - name: Predator Annihilator
     pricing:
       - range: "[1,2]"
@@ -980,11 +1011,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 170 }
+          - { models: 1, points: 180 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 190 }
+          - { models: 1, points: 200 }
     wargear:
       - { item: Macro plasma incinerator, points: 10 }
   - name: Reiver Squad
@@ -1008,22 +1039,22 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 190 }
+          - { models: 1, points: 200 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 210 }
+          - { models: 1, points: 220 }
   - name: Repulsor Executioner
     groupTitle: Space Marines
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 260 }
+          - { models: 1, points: 270 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 280 }
+          - { models: 1, points: 290 }
     wargear:
       - { item: Heavy Laser Destroyer, points: 10 }
   - name: Rhino
@@ -1032,11 +1063,11 @@ units:
       - range: "[1,3]"
         label: Your 1st To 3rd Units Cost
         costs:
-          - { models: 1, points: 70 }
+          - { models: 1, points: 75 }
       - range: "[4,)"
         label: Your 4th + Unit Costs
         costs:
-          - { models: 1, points: 80 }
+          - { models: 1, points: 85 }
   - name: Rhino Primaris
     pricing:
       - range: "[1,)"
@@ -1103,18 +1134,18 @@ units:
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 150 }
+          - { models: 1, points: 155 }
   - name: Storm Speeder Thunderstrike
     groupTitle: Space Marines
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 140 }
+          - { models: 1, points: 155 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 150 }
+          - { models: 1, points: 170 }
   - name: Stormhawk Interceptor
     pricing:
       - range: "[1,)"
@@ -1181,6 +1212,7 @@ units:
       - Fortis Kill Team
       - Intercessor Squad
       - Sword Brethren Squad
+      - Vanguard Veteran Squad
   - name: Terrax-Pattern Termite
     pricing:
       - range: "[1,)"
@@ -1220,13 +1252,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 110 }
-          - { models: 10, points: 220 }
+          - { models: 5, points: 100 }
+          - { models: 10, points: 210 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 130 }
-          - { models: 10, points: 240 }
+          - { models: 5, points: 120 }
+          - { models: 10, points: 230 }
   - name: Venerable Dreadnought
     pricing:
       - range: "[1,)"

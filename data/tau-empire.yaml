@@ -1,7 +1,7 @@
 name: T’au Empire
 slug: tau-empire
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Advanced Acquisition Cadre
     dp: 1
@@ -131,7 +131,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 50 }
+          - { models: 1, points: 40 }
     leaderTo:
       - Breacher Team
       - Strike Team
@@ -258,7 +258,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 50 }
+          - { models: 1, points: 40 }
     leaderTo:
       - Breacher Team
       - Strike Team
@@ -466,11 +466,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 190 }
+          - { models: 1, points: 180 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 220 }
+          - { models: 1, points: 210 }
     wargear:
       - { item: Ion Accelerator, points: 25 }
   - name: Shas’O R’Alai
@@ -503,17 +503,17 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 375 }
+          - { models: 1, points: 360 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 400 }
+          - { models: 1, points: 385 }
   - name: Strike Team
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 70 }
+          - { models: 10, points: 65 }
   - name: Sun Shark Bomber
     pricing:
       - range: "[1,)"
@@ -543,7 +543,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 2, points: 240 }
+          - { models: 2, points: 250 }
   - name: Tidewall Droneport
     pricing:
       - range: "[1,)"

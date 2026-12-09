@@ -1,7 +1,7 @@
 name: Astra Militarum
 slug: astra-militarum
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Abhuman Auxiliaries
     dp: 1
@@ -10,7 +10,7 @@ detachments:
     unique: Abhuman
     enhancements:
       - { name: Exemplar of Duty (Upgrade), points: 10, leaderTo: [ Ogryn Squad, Bullgryn Squad ] }
-      - { name: Sharp Eyes (Upgrade), points: 10 }
+      - { name: Sharp Eyes (Upgrade), points: 10, leaderTo: [ Ogryn Squad, Bullgryn Squad ] }
   - name: Armoured Infantry
     dp: 2
     objectives:
@@ -47,14 +47,14 @@ detachments:
   - name: Grizzled Company
     dp: 3
     objectives:
-      - PRIORITY ASSETS
+      - TAKE AND HOLD
       - PURGE THE FOE
     unique: Abhuman
     enhancements:
       - { name: Abhuman Detail, points: 20, leaderTo: [ Ogryn Squad, Bullgryn Squad ] }
-      - { name: Aquilan Eye, points: 20 }
-      - { name: Laud Hailer, points: 10 }
-      - { name: Spec Ops Veteran, points: 15 }
+      - { name: Aquilan Eye, points: 20, leaderTo: [ Ogryn Squad, Bullgryn Squad ] }
+      - { name: Laud Hailer, points: 10, leaderTo: [ Ogryn Squad, Bullgryn Squad ] }
+      - { name: Spec Ops Veteran, points: 15, leaderTo: [ Ogryn Squad, Bullgryn Squad ] }
   - name: Hammer Of The Emperor
     dp: 2
     objectives:
@@ -269,8 +269,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 70 }
-          - { models: 20, points: 145 }
+          - { models: 10, points: 65 }
+          - { models: 20, points: 130 }
   - name: Carnodon
     pricing:
       - range: "[1,)"
@@ -297,8 +297,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 70 }
-          - { models: 20, points: 135 }
+          - { models: 10, points: 65 }
+          - { models: 20, points: 120 }
   - name: Centaur Light Carrier
     pricing:
       - range: "[1,)"
@@ -372,7 +372,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 110 }
+          - { models: 1, points: 130 }
     leaderTo:
       - Cadian Shock Troops
       - Catachan Jungle Fighters
@@ -410,8 +410,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 70 }
-          - { models: 20, points: 135 }
+          - { models: 10, points: 65 }
+          - { models: 20, points: 130 }
   - name: Death Rider Commissar
     pricing:
       - range: "[1,)"
@@ -490,7 +490,7 @@ units:
         costs:
           - { models: 2, points: 90 }
     wargear:
-      - { item: Bombast field gun, points: 10 }
+      - { item: Bombast Field Gun, points: 10 }
   - name: Gaunt’S Ghosts
     pricing:
       - range: "[1,)"
@@ -556,18 +556,18 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 115 }
+          - { models: 1, points: 105 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 125 }
+          - { models: 1, points: 115 }
   - name: Hippogriff Afv
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
           - { models: 1, points: 70 }
-          - { models: 2, points: 140 }
+          - { models: 2, points: 130 }
   - name: Hydra
     pricing:
       - range: "[1,)"
@@ -620,7 +620,7 @@ units:
         costs:
           - { models: 4, points: 70 }
     wargear:
-      - { item: Krieg heavy flamer, points: 5 }
+      - { item: Krieg Heavy Flamer, points: 5 }
   - name: Leman Russ Battle Tank
     pricing:
       - range: "[1,2]"
@@ -640,13 +640,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 195 }
+          - { models: 1, points: 180 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 210 }
+          - { models: 1, points: 195 }
     wargear:
-      - { item: Demolisher battle cannon, points: 15 }
+      - { item: Demolisher Battle Cannon, points: 15 }
       - { item: Multi-melta, points: 5 }
       - { item: Lascannon, points: 5 }
       - { item: Plasma cannon, points: 5 }
@@ -856,11 +856,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 85 }
+          - { models: 5, points: 90 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 95 }
+          - { models: 5, points: 110 }
     leaderTo:
       - Tempestus Scions
   - name: Ministorum Priest
@@ -993,21 +993,21 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 260 }
+          - { models: 1, points: 245 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 275 }
+          - { models: 1, points: 260 }
   - name: Rogal Dorn Commander
     pricing:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 290 }
+          - { models: 1, points: 275 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 305 }
+          - { models: 1, points: 290 }
   - name: Sabre Weapons Battery
     pricing:
       - range: "[1,)"
@@ -1173,16 +1173,11 @@ units:
           - { models: 10, points: 95 }
   - name: Tempestus Scions
     pricing:
-      - range: "[1,2]"
-        label: Your 1st To 2nd Units Cost
+      - range: "[1,)"
+        label: Your Unit Costs
         costs:
-          - { models: 5, points: 75 }
+          - { models: 5, points: 70 }
           - { models: 10, points: 150 }
-      - range: "[3,)"
-        label: Your 3rd + Unit Costs
-        costs:
-          - { models: 5, points: 85 }
-          - { models: 10, points: 160 }
   - name: Trojan Support Vehicle
     pricing:
       - range: "[1,)"
@@ -1195,7 +1190,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 85 }
+          - { models: 1, points: 70 }
     leaderTo:
       - Cadian Shock Troops
       - Kasrkin

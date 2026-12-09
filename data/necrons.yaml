@@ -1,7 +1,7 @@
 name: Necrons
 slug: necrons
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Annihilation Legion
     dp: 2
@@ -46,9 +46,9 @@ detachments:
     objectives:
       - PURGE THE FOE
     enhancements:
-      - { name: Cursed Circlet, points: 25 }
-      - { name: Destroyer Ankh, points: 20 }
-      - { name: Mark of the Nekrosor, points: 20 }
+      - { name: Cursed Circlet, points: 25, supportTo: [ Lokhust Heavy Destroyers, Ophydian Destroyers, Skorpekh Destroyers, Lokhust Destroyers ] }
+      - { name: Destroyer Ankh, points: 20, supportTo: [ Lokhust Heavy Destroyers, Ophydian Destroyers, Skorpekh Destroyers, Lokhust Destroyers ] }
+      - { name: Mark of the Nekrosor, points: 20, supportTo: [ Lokhust Heavy Destroyers, Ophydian Destroyers, Skorpekh Destroyers, Lokhust Destroyers ] }
       - { name: Murdermind, points: 15, supportTo: [ Lokhust Heavy Destroyers, Ophydian Destroyers, Skorpekh Destroyers, Lokhust Destroyers ] }
   - name: Hand Of The Dynasty
     dp: 1
@@ -158,7 +158,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 130 }
+          - { models: 1, points: 125 }
   - name: Canoptek Macrocytes
     pricing:
       - range: "[1,)"
@@ -183,8 +183,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 65 }
-          - { models: 2, points: 110 }
+          - { models: 1, points: 60 }
+          - { models: 2, points: 100 }
   - name: Canoptek Tomb Crawlers
     pricing:
       - range: "[1,)"
@@ -228,11 +228,11 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 70 }
+          - { models: 1, points: 60 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 80 }
+          - { models: 1, points: 70 }
     supportTo:
       - Immortals
       - Necron Warriors
@@ -297,7 +297,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 75 }
+          - { models: 1, points: 65 }
     supportTo:
       - Canoptek Macrocytes
       - Immortals
@@ -313,7 +313,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 75 }
+          - { models: 1, points: 65 }
   - name: Illuminor Szeras
     pricing:
       - range: "[1,)"
@@ -326,7 +326,7 @@ units:
         label: Your Unit Costs
         costs:
           - { models: 5, points: 65 }
-          - { models: 10, points: 130 }
+          - { models: 10, points: 120 }
   - name: Imotekh The Stormlord
     pricing:
       - range: "[1,)"
@@ -409,8 +409,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 85 }
-          - { models: 20, points: 190 }
+          - { models: 10, points: 80 }
+          - { models: 20, points: 180 }
   - name: Nekrosor Ammentar
     pricing:
       - range: "[1,)"

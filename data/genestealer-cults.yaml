@@ -1,7 +1,7 @@
 name: Genestealer Cults
 slug: genestealer-cults
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Biosanctic Broodsurge
     dp: 2
@@ -87,23 +87,23 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 140 }
-          - { models: 10, points: 280 }
+          - { models: 5, points: 150 }
+          - { models: 10, points: 300 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 150 }
-          - { models: 10, points: 290 }
+          - { models: 5, points: 160 }
+          - { models: 10, points: 310 }
   - name: Abominant
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 85 }
+          - { models: 1, points: 95 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 95 }
+          - { models: 1, points: 105 }
     leaderTo:
       - Aberrants
   - name: Achilles Ridgerunners
@@ -152,20 +152,18 @@ units:
         costs:
           - { models: 5, points: 85 }
           - { models: 10, points: 150 }
-          - { models: 9, points: 160 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
           - { models: 5, points: 95 }
           - { models: 10, points: 160 }
-          - { models: 9, points: 170 }
   - name: Benefictus
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
           - { models: 1, points: 75 }
-    leaderTo:
+    supportTo:
       - Acolyte Hybrids With Autopistols
       - Acolyte Hybrids With Hand Flamers
       - Hybrid Metamorphs
@@ -284,7 +282,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 80 }
+          - { models: 1, points: 85 }
     leaderTo:
       - Purestrain Genestealers
   - name: Primus
@@ -292,7 +290,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 60 }
+          - { models: 1, points: 75 }
     leaderTo:
       - Acolyte Hybrids With Autopistols
       - Acolyte Hybrids With Hand Flamers
@@ -303,13 +301,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 75 }
-          - { models: 10, points: 140 }
+          - { models: 5, points: 80 }
+          - { models: 10, points: 150 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 85 }
-          - { models: 10, points: 150 }
+          - { models: 5, points: 90 }
+          - { models: 10, points: 160 }
   - name: Reductus Saboteur
     pricing:
       - range: "[1,2]"

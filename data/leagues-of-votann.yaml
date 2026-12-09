@@ -1,7 +1,7 @@
 name: Leagues of Votann
 slug: leagues-of-votann
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Armoured Trailblazers
     dp: 1
@@ -53,8 +53,8 @@ detachments:
     enhancements:
       - { name: Calculated Tenacity, points: 15 }
       - { name: Fârstrydr Node, points: 20 }
-      - { name: Graviton Vault, points: 5 }
-      - { name: Mantle of Elders, points: 10 }
+      - { name: Graviton Vault, points: 10 }
+      - { name: Mantle of Elders, points: 15 }
   - name: Hearthguard Covenant
     dp: 1
     objectives:
@@ -89,7 +89,7 @@ detachments:
       - { name: Eye for Weakness, points: 25 }
       - { name: Nomad Strategist, points: 20 }
       - { name: Surgical Saboteur, points: 10 }
-      - { name: Writ of Acquisition, points: 10 }
+      - { name: Writ of Acquisition, points: 20 }
 units:
   - name: Arkanyst Evaluator
     pricing:
@@ -236,7 +236,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 65 }
+          - { models: 1, points: 75 }
     leaderTo:
       - Einhyr Hearthguard
       - Hearthkyn Warriors
@@ -286,7 +286,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 100 }
+          - { models: 1, points: 80 }
     leaderTo:
       - Einhyr Hearthguard
       - Hearthkyn Warriors

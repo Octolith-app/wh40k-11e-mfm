@@ -1,7 +1,7 @@
 name: Adeptus Mechanicus
 slug: adeptus-mechanicus
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Cohort Acquisitus
     dp: 1
@@ -18,7 +18,7 @@ detachments:
       - { name: Arch-negator, points: 5 }
       - { name: Emotionless Clarity, points: 10 }
       - { name: Lord of Machines, points: 15 }
-      - { name: Necromechanic, points: 20 }
+      - { name: Necromechanic, points: 40 }
   - name: Data-Psalm Conclave
     dp: 2
     objectives:
@@ -114,14 +114,14 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 220 }
+          - { models: 1, points: 245 }
   - name: Corpuscarii Electro-Priests
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 60 }
-          - { models: 10, points: 120 }
+          - { models: 5, points: 50 }
+          - { models: 10, points: 100 }
   - name: Cybernetica Datasmith
     pricing:
       - range: "[1,)"
@@ -135,18 +135,18 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 65 }
-          - { models: 10, points: 130 }
+          - { models: 5, points: 55 }
+          - { models: 10, points: 110 }
   - name: Hastarii Exterminators
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 100 }
+          - { models: 5, points: 90 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 115 }
+          - { models: 5, points: 105 }
   - name: Hastarii Fusiliers
     pricing:
       - range: "[1,2]"
@@ -162,36 +162,36 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 80 }
-          - { models: 2, points: 160 }
-          - { models: 3, points: 250 }
+          - { models: 1, points: 85 }
+          - { models: 2, points: 170 }
+          - { models: 3, points: 265 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 95 }
-          - { models: 2, points: 175 }
-          - { models: 3, points: 265 }
+          - { models: 1, points: 100 }
+          - { models: 2, points: 185 }
+          - { models: 3, points: 280 }
     wargear:
-      - { item: Twin Cognis Lascannon, points: 10 }
+      - { item: Twin Cognis Lascannon, points: 5 }
   - name: Kastelan Robots
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
           - { models: 2, points: 150 }
-          - { models: 4, points: 300 }
+          - { models: 4, points: 320 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
           - { models: 2, points: 180 }
-          - { models: 4, points: 330 }
+          - { models: 4, points: 350 }
   - name: Kataphron Breachers
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 3, points: 140 }
-          - { models: 6, points: 290 }
+          - { models: 3, points: 130 }
+          - { models: 6, points: 260 }
   - name: Kataphron Destroyers
     pricing:
       - range: "[1,)"
@@ -204,7 +204,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 150 }
+          - { models: 1, points: 160 }
   - name: Pteraxii Skystalkers
     pricing:
       - range: "[1,2]"
@@ -298,7 +298,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 35 }
+          - { models: 1, points: 30 }
     supportTo:
       - Hastarii Exterminators
       - Hastarii Fusiliers
@@ -317,13 +317,13 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 85 }
+          - { models: 10, points: 80 }
   - name: Skorpius Disintegrator
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 160 }
+          - { models: 1, points: 170 }
     wargear:
       - { item: Ferrumite cannon, points: 10 }
   - name: Skorpius Dunerider
@@ -341,9 +341,9 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 55 }
-          - { models: 2, points: 95 }
-          - { models: 3, points: 140 }
+          - { models: 1, points: 50 }
+          - { models: 2, points: 90 }
+          - { models: 3, points: 130 }
   - name: Sydonian Dragoons With Taser Lances
     pricing:
       - range: "[1,)"
@@ -381,7 +381,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 55 }
+          - { models: 1, points: 65 }
     leaderTo:
       - Corpuscarii Electro-Priests
       - Fulgurite Electro-Priests
@@ -439,7 +439,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 180 }
+          - { models: 1, points: 205 }
   - name: X-101
     pricing:
       - range: "[1,)"

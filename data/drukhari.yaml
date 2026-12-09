@@ -1,7 +1,7 @@
 name: Drukhari
 slug: drukhari
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Covenite Coterie
     dp: 2
@@ -18,7 +18,7 @@ detachments:
       - RECONNAISSANCE
     enhancements:
       - { name: Hyperstimm Trafficker, points: 20 }
-      - { name: Periapt of Torments, points: 20 }
+      - { name: Prelude Performer, points: 20 }
   - name: Kabalite Agonysts
     dp: 1
     objectives:
@@ -45,10 +45,9 @@ detachments:
       - { name: Eye of Spite, points: 15 }
       - { name: Labyrinthine Cunning, points: 25 }
   - name: Reaper’S Wager
-    dp: 3
+    dp: 2
     objectives:
       - PRIORITY ASSETS
-      - PURGE THE FOE
     enhancements:
       - { name: Archraider, points: 15 }
       - { name: Conductor of Torment, points: 20 }
@@ -117,7 +116,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 85 }
+          - { models: 1, points: 80 }
     leaderTo:
       - Incubi
   - name: Grotesques
@@ -141,7 +140,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 115 }
+          - { models: 10, points: 110 }
   - name: Hellions
     pricing:
       - range: "[1,2]"
@@ -171,7 +170,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 10, points: 110 }
+          - { models: 10, points: 100 }
   - name: Lady Malys
     pricing:
       - range: "[1,)"
@@ -195,13 +194,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 80 }
-          - { models: 10, points: 160 }
+          - { models: 5, points: 75 }
+          - { models: 10, points: 150 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 90 }
-          - { models: 10, points: 170 }
+          - { models: 5, points: 85 }
+          - { models: 10, points: 160 }
   - name: Raider
     pricing:
       - range: "[1,3]"
@@ -232,7 +231,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 170 }
+          - { models: 1, points: 155 }
   - name: Reaper
     pricing:
       - range: "[1,)"
@@ -270,11 +269,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 75 }
+          - { models: 5, points: 70 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 85 }
+          - { models: 5, points: 80 }
   - name: Succubus
     pricing:
       - range: "[1,)"
@@ -328,7 +327,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 245 }
+          - { models: 1, points: 225 }
   - name: Wracks
     pricing:
       - range: "[1,)"

@@ -1,7 +1,7 @@
 name: Tyranids
 slug: tyranids
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Ambush Predators
     dp: 1
@@ -24,9 +24,9 @@ detachments:
     objectives:
       - PURGE THE FOE
     enhancements:
+      - { name: Enhanced Senses (Upgrade), points: 10 }
       - { name: Enraged Reserves, points: 20 }
       - { name: Monstrous Nemesis, points: 25 }
-      - { name: Null Nodules, points: 10 }
       - { name: Ominous Presence, points: 15 }
   - name: Invasion Fleet
     dp: 3
@@ -65,7 +65,7 @@ detachments:
       - { name: Destabilising Predation (Upgrade), points: 20 }
       - { name: Synaptoprescience (Upgrade), points: 30 }
   - name: Unending Swarm
-    dp: 2
+    dp: 1
     objectives:
       - TAKE AND HOLD
     enhancements:
@@ -117,7 +117,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 80 }
+          - { models: 1, points: 85 }
     leaderTo:
       - Genestealers
   - name: Carnifexes
@@ -127,6 +127,8 @@ units:
         costs:
           - { models: 1, points: 90 }
           - { models: 2, points: 180 }
+    wargear:
+      - { item: Heavy Venom Cannon, points: 5 }
   - name: Deathleaper
     pricing:
       - range: "[1,)"
@@ -145,11 +147,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 135 }
+          - { models: 1, points: 145 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 145 }
+          - { models: 1, points: 155 }
   - name: Gargoyles
     pricing:
       - range: "[1,)"
@@ -162,19 +164,19 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 75 }
-          - { models: 10, points: 140 }
+          - { models: 5, points: 80 }
+          - { models: 10, points: 150 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 85 }
-          - { models: 10, points: 150 }
+          - { models: 5, points: 90 }
+          - { models: 10, points: 160 }
   - name: Harpy
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 185 }
+          - { models: 1, points: 175 }
   - name: Harridan
     pricing:
       - range: "[1,1]"
@@ -231,6 +233,8 @@ units:
           - { models: 1, points: 195 }
     leaderTo:
       - Tyrant Guard
+    wargear:
+      - { item: Heavy Venom Cannon, points: 10 }
   - name: Hormagaunts
     pricing:
       - range: "[1,)"
@@ -324,7 +328,7 @@ units:
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 270 }
+          - { models: 1, points: 290 }
   - name: Norn Emissary
     pricing:
       - range: "[1,1]"
@@ -334,13 +338,13 @@ units:
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 270 }
+          - { models: 1, points: 280 }
   - name: Old One Eye
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 130 }
+          - { models: 1, points: 140 }
     leaderTo:
       - Carnifexes
   - name: Parasite Of Mortrex
@@ -523,8 +527,8 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 3, points: 55 }
-          - { models: 6, points: 110 }
+          - { models: 3, points: 85 }
+          - { models: 6, points: 140 }
   - name: Von Ryan’S Leapers
     pricing:
       - range: "[1,)"

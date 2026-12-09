@@ -1,7 +1,7 @@
 name: Aeldari
 slug: aeldari
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Armoured Warhost
     dp: 1
@@ -77,7 +77,7 @@ detachments:
     objectives:
       - RECONNAISSANCE
     enhancements:
-      - { name: Assassins' Eye (Upgrade), points: 15 }
+      - { name: Assassins’ Eye (Upgrade), points: 15 }
       - { name: Camouflaged Snipers (Upgrade), points: 10 }
   - name: Seer Council
     dp: 2
@@ -144,7 +144,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 135 }
+          - { models: 1, points: 125 }
     leaderTo:
       - Dire Avengers
   - name: Autarch
@@ -245,7 +245,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 75 }
+          - { models: 5, points: 70 }
           - { models: 10, points: 140 }
   - name: Corsair Voidreavers
     pricing:
@@ -260,13 +260,13 @@ units:
         label: Your Unit Costs
         costs:
           - { models: 5, points: 70 }
-          - { models: 10, points: 140 }
+          - { models: 10, points: 125 }
   - name: Crimson Hunter
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 160 }
+          - { models: 1, points: 145 }
   - name: D-Cannon Platform
     pricing:
       - range: "[1,2]"
@@ -290,7 +290,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 65 }
+          - { models: 1, points: 60 }
   - name: Dire Avengers
     pricing:
       - range: "[1,)"
@@ -315,7 +315,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 120 }
+          - { models: 1, points: 110 }
     leaderTo:
       - Guardian Defenders
       - Storm Guardians
@@ -357,8 +357,12 @@ units:
           - { models: 10, points: 250 }
   - name: Fire Prism
     pricing:
-      - range: "[1,)"
-        label: Your Unit Costs
+      - range: "[1,2]"
+        label: Your 1st To 2nd Units Cost
+        costs:
+          - { models: 1, points: 140 }
+      - range: "[3,)"
+        label: Your 3rd + Unit Costs
         costs:
           - { models: 1, points: 150 }
   - name: Firestorm
@@ -387,7 +391,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 155 }
+          - { models: 1, points: 140 }
   - name: Hornet
     pricing:
       - range: "[1,)"
@@ -473,7 +477,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 100 }
+          - { models: 1, points: 90 }
     leaderTo:
       - Dark Reapers
   - name: Night Spinner
@@ -481,11 +485,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 165 }
+          - { models: 1, points: 155 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 195 }
+          - { models: 1, points: 185 }
   - name: Nightwing
     pricing:
       - range: "[1,)"
@@ -572,7 +576,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 3, points: 90 }
+          - { models: 3, points: 85 }
           - { models: 6, points: 165 }
   - name: Skathach Wraithknight
     pricing:
@@ -587,15 +591,15 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 2, points: 90 }
-          - { models: 4, points: 180 }
+          - { models: 2, points: 80 }
+          - { models: 4, points: 160 }
   - name: Solitaire
     groupTitle: Harlequins
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 105 }
+          - { models: 1, points: 95 }
   - name: Spiritseer
     pricing:
       - range: "[1,)"
@@ -639,19 +643,19 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 75 }
-          - { models: 10, points: 145 }
+          - { models: 5, points: 70 }
+          - { models: 10, points: 130 }
   - name: Swooping Hawks
     pricing:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 95 }
+          - { models: 5, points: 90 }
           - { models: 10, points: 190 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 110 }
+          - { models: 5, points: 105 }
           - { models: 10, points: 205 }
   - name: The Visarch
     groupTitle: Ynnari
@@ -681,10 +685,10 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 5, points: 85 }
-          - { models: 6, points: 100 }
-          - { models: 11, points: 190 }
-          - { models: 12, points: 205 }
+          - { models: 5, points: 75 }
+          - { models: 6, points: 90 }
+          - { models: 11, points: 175 }
+          - { models: 12, points: 180 }
   - name: Troupe Master
     groupTitle: Harlequins
     pricing:
@@ -720,7 +724,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 115 }
+          - { models: 1, points: 105 }
   - name: Vyper
     pricing:
       - range: "[1,)"
@@ -775,13 +779,13 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 5, points: 105 }
-          - { models: 10, points: 200 }
+          - { models: 5, points: 100 }
+          - { models: 10, points: 190 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 5, points: 125 }
-          - { models: 10, points: 220 }
+          - { models: 5, points: 120 }
+          - { models: 10, points: 210 }
   - name: Wasp Assault Walker
     pricing:
       - range: "[1,)"

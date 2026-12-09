@@ -1,7 +1,7 @@
 name: Chaos Knights
 slug: chaos-knights
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Bastions Of Tyranny
     dp: 1
@@ -49,7 +49,7 @@ detachments:
       - PURGE THE FOE
     enhancements:
       - { name: Bestial Aspect, points: 30 }
-      - { name: Blasphemous Engine, points: 35 }
+      - { name: Blasphemous Engine, points: 25 }
       - { name: Fleshmetal Fusion, points: 35 }
       - { name: Knight Diabolus, points: 25 }
   - name: Lords Of Dread
@@ -57,8 +57,8 @@ detachments:
     objectives:
       - TAKE AND HOLD
     enhancements:
-      - { name: Blade of Celerity, points: 35 }
-      - { name: Blessing of the Dark Master, points: 20 }
+      - { name: Blade of Celerity, points: 25 }
+      - { name: Blessing of the Dark Master, points: 30 }
       - { name: Mirror of Fates, points: 30 }
       - { name: Putrid Carapace, points: 30 }
       - { name: Throne Mechanicum of Skulls, points: 25 }
@@ -68,7 +68,7 @@ detachments:
     objectives:
       - PURGE THE FOE
     enhancements:
-      - { name: Malevolent Heraldry, points: 30 }
+      - { name: Malevolent Heraldry, points: 20 }
       - { name: Nightmare’s Master, points: 20 }
       - { name: Tyrant’s Shadow, points: 25 }
       - { name: Veil of Medrengard, points: 35 }
@@ -211,11 +211,11 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 390 }
+          - { models: 1, points: 400 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 410 }
+          - { models: 1, points: 420 }
   - name: War Dog Brigand
     pricing:
       - range: "[1,)"

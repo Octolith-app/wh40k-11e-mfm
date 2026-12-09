@@ -1,7 +1,7 @@
 name: Grey Knights
 slug: grey-knights
-version: "1.6"
-firstSeen: 2026-10-14
+version: "1.7"
+firstSeen: 2026-12-09
 detachments:
   - name: Argent Assault
     dp: 1
@@ -113,7 +113,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 70 }
+          - { models: 1, points: 60 }
     leaderTo:
       - Brotherhood Terminator Squad
       - Paladin Squad
@@ -122,11 +122,11 @@ units:
       - range: "[1,1]"
         label: Your 1st Unit Costs
         costs:
-          - { models: 1, points: 95 }
+          - { models: 1, points: 85 }
       - range: "[2,)"
         label: Your 2nd + Unit Costs
         costs:
-          - { models: 1, points: 105 }
+          - { models: 1, points: 95 }
     leaderTo:
       - Brotherhood Terminator Squad
       - Paladin Squad
@@ -186,7 +186,7 @@ units:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
-          - { models: 1, points: 130 }
+          - { models: 1, points: 120 }
     leaderTo:
       - Brotherhood Terminator Squad
       - Paladin Squad
@@ -271,11 +271,11 @@ units:
       - range: "[1,2]"
         label: Your 1st To 2nd Units Cost
         costs:
-          - { models: 1, points: 205 }
+          - { models: 1, points: 195 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
-          - { models: 1, points: 220 }
+          - { models: 1, points: 210 }
     wargear:
       - { item: Heavy psycannon, points: 15 }
   - name: Paladin Squad
@@ -285,15 +285,15 @@ units:
         costs:
           - { models: 4, points: 185 }
           - { models: 5, points: 230 }
-          - { models: 8, points: 385 }
-          - { models: 10, points: 490 }
+          - { models: 8, points: 370 }
+          - { models: 10, points: 460 }
       - range: "[3,)"
         label: Your 3rd + Unit Costs
         costs:
           - { models: 4, points: 225 }
           - { models: 5, points: 270 }
-          - { models: 8, points: 425 }
-          - { models: 10, points: 530 }
+          - { models: 8, points: 410 }
+          - { models: 10, points: 500 }
     wargear:
       - { item: Psycannon, points: 5 }
   - name: Purgation Squad
@@ -327,21 +327,21 @@ units:
       - range: "[1,3]"
         label: Your 1st To 3rd Units Cost
         costs:
-          - { models: 1, points: 75 }
+          - { models: 1, points: 80 }
       - range: "[4,)"
         label: Your 4th + Unit Costs
         costs:
-          - { models: 1, points: 85 }
+          - { models: 1, points: 90 }
   - name: Rhino
     pricing:
       - range: "[1,3]"
         label: Your 1st To 3rd Units Cost
         costs:
-          - { models: 1, points: 70 }
+          - { models: 1, points: 75 }
       - range: "[4,)"
         label: Your 4th + Unit Costs
         costs:
-          - { models: 1, points: 80 }
+          - { models: 1, points: 85 }
   - name: Servitors
     pricing:
       - range: "[1,)"
