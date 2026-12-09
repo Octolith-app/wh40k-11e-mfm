@@ -352,6 +352,10 @@ const PAGE_BOILERPLATE: readonly string[] = [
   RULES_PANELS.muster,
   'Show Legends', // the Legends toggle label (sits in the content area, not the nav)
   'Hide Legends', // its toggled state, on browser (Legends) renders
+  // v1.7 site (2026-12-09): the points pages sit under a "Faction Points" tab and
+  // link to the faction's entry in the new rules Update Log.
+  'FACTION POINTS',
+  'View rules updates',
   'UNITS',
   'DETACHMENTS',
   'LEGENDS', // section heading shown on browser renders with Legends toggled on
@@ -468,7 +472,7 @@ function assertFactionCovered($: CheerioAPI, slug: string, name: string, version
   // name, sub-group/parent-army titles and version) remain. Catches a brand-new
   // top-level section that sits outside any card.
   $(CARD_SELECTOR).remove();
-  $('header, nav, [id^="onetrust"], .onetrust-pc-dark-filter').remove();
+  $('header, nav, footer, [id^="onetrust"], .onetrust-pc-dark-filter').remove();
   $('script, style, noscript, svg, head, link').remove();
   // The rules panels (open only) are captured into meta.yaml, not faction data.
   for (const label of Object.values(RULES_PANELS)) findPanel($, label)?.remove();
@@ -630,6 +634,8 @@ export function markLegends(base: FactionContent, full: FactionContent): Faction
 }
 
 /** Parse the landing page into the site version and the list of faction subpages. */
+const NON_FACTION_SLUGS: ReadonlySet<string> = new Set(['core-rules', 'update-log']);
+
 export function parseIndex(html: string): SiteIndex {
   const $ = load(html);
   const version = parseVersion($);
@@ -639,6 +645,8 @@ export function parseIndex(html: string): SiteIndex {
     const m = href.match(/^\/en\/([a-z0-9-]+)$/);
     if (!m) return;
     const slug = m[1] as string;
+    // v1.7 site: the nav also links the rules pages, which carry no points.
+    if (NON_FACTION_SLUGS.has(slug)) return;
     const text = clean($(el).text());
     if (text && !seen.has(slug)) seen.set(slug, text);
   });
