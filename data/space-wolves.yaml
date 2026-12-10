@@ -1422,6 +1422,7 @@ units:
         label: Your Unit Costs
         costs:
           - { models: 1, points: 165 }
+    legends: true
   - name: Vindicator
     pricing:
       - range: "[1,2]"
