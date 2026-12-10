@@ -133,18 +133,39 @@ units:
         label: Your Unit Costs
         costs:
           - { models: 1, points: 330 }
+  - name: C’Tan Shard Of The Deceiver
+    detachment: Pantheon Of Woe
+    pricing:
+      - range: "[1,)"
+        label: Your Unit Costs
+        costs:
+          - { models: 1, points: 375 }
   - name: C’Tan Shard Of The Nightbringer
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
           - { models: 1, points: 360 }
+  - name: C’Tan Shard Of The Nightbringer
+    detachment: Pantheon Of Woe
+    pricing:
+      - range: "[1,)"
+        label: Your Unit Costs
+        costs:
+          - { models: 1, points: 405 }
   - name: C’Tan Shard Of The Void Dragon
     pricing:
       - range: "[1,)"
         label: Your Unit Costs
         costs:
           - { models: 1, points: 345 }
+  - name: C’Tan Shard Of The Void Dragon
+    detachment: Pantheon Of Woe
+    pricing:
+      - range: "[1,)"
+        label: Your Unit Costs
+        costs:
+          - { models: 1, points: 380 }
   - name: Canoptek Acanthrites
     pricing:
       - range: "[1,)"
@@ -626,6 +647,17 @@ units:
         label: Your 2nd + Unit Costs
         costs:
           - { models: 1, points: 360 }
+  - name: Transcendent C’Tan
+    detachment: Pantheon Of Woe
+    pricing:
+      - range: "[1,1]"
+        label: Your 1st Unit Costs
+        costs:
+          - { models: 1, points: 380 }
+      - range: "[2,)"
+        label: Your 2nd + Unit Costs
+        costs:
+          - { models: 1, points: 400 }
   - name: Trazyn The Infinite
     pricing:
       - range: "[1,)"
