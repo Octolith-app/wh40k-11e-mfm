@@ -134,6 +134,7 @@ units:
         costs:
           - { models: 1, points: 330 }
   - name: C’Tan Shard Of The Deceiver
+    groupTitle: In The Pantheon Of Woe Detachment
     detachment: Pantheon Of Woe
     pricing:
       - range: "[1,)"
@@ -147,6 +148,7 @@ units:
         costs:
           - { models: 1, points: 360 }
   - name: C’Tan Shard Of The Nightbringer
+    groupTitle: In The Pantheon Of Woe Detachment
     detachment: Pantheon Of Woe
     pricing:
       - range: "[1,)"
@@ -160,6 +162,7 @@ units:
         costs:
           - { models: 1, points: 345 }
   - name: C’Tan Shard Of The Void Dragon
+    groupTitle: In The Pantheon Of Woe Detachment
     detachment: Pantheon Of Woe
     pricing:
       - range: "[1,)"
@@ -648,6 +651,7 @@ units:
         costs:
           - { models: 1, points: 360 }
   - name: Transcendent C’Tan
+    groupTitle: In The Pantheon Of Woe Detachment
     detachment: Pantheon Of Woe
     pricing:
       - range: "[1,1]"
